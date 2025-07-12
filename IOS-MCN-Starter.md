@@ -1,4 +1,4 @@
-This provides important links of IOS MCN project.
+This provides basic overview and orientation for IOS-MCN Project along with important links of the project.
 
 # IOS MCN Basic Orientation and Understanding
  Gives an overview and basic orientation on the IOS MCN Project
