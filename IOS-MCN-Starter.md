@@ -1,4 +1,3 @@
-# IOS MCN Starter
 This provides important links of IOS MCN project.
 
 * [IOS MCN Basic Orientation and Understanding](https://drive.google.com/drive/u/1/folders/1alslA_GvTCwYWvPmQ0VPlOI9dekmpIXK) : Gives an overview and basic orientation on the IOS MCN Project
